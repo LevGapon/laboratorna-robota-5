@@ -1,0 +1,156 @@
+header {
+height: 7vh;
+width: 100%;
+background-color: white;
+display: flex;
+justify-content: center;
+position: fixed;
+z-index: 5;
+}
+nav {
+width: 90%;
+display: flex;
+align-items: center;
+justify-content:space-between;
+}
+#logo a {
+font-family: "Rubik Maps", system-ui;
+font-weight: 400;
+font-style: normal;
+font-size: 35pt;
+text-decoration: none;
+background-image: linear-gradient(to right, #0DE2FA,#0DFF15, #F739F7);
+background-clip: text;
+box-decoration-break: clone;
+}
+ul{
+display: flex;
+align-items: center;
+margin-right: 100px;
+}
+li {
+margin: 20px;
+list-style: none;
+}
+li a {
+font-family: "Roboto", sans-serif;
+font-size:25pt;
+font-weight: 300;
+text-decoration: none;
+color: #000000;
+}
+
+
+
+#separator {
+height: 10vh;
+width: 100%;
+}
+#header {
+height: 7vh;
+width: 100%;
+}
+.individ{
+    position: relative;
+    top: 50px;
+}
+#header p {
+font-family: "Roboto", sans-serif;
+font-size: 35pt;
+margin: 0;
+text-align: center;
+color: #DC9B32;
+}
+#content {
+height: 83vh;
+width: 100%;
+display: flex;
+justify-content: center;
+}
+#cakes {
+width: 80%;
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr;
+place-items: center;
+}
+.cake {
+    position: relative;
+    top: 70px;
+width: 260px;
+height: 295px;
+background-color: #4b4848;
+border-radius: 40px;
+display: flex;
+justify-content: center;
+align-items:end;
+margin-bottom: 10px;
+}
+.cake p {
+font-size: 20pt;
+color:white;
+font-weight:lighter;
+font-family: "Roboto", sans-serif;
+}
+.cake_napoleon {
+background-image: url(images/napoleon.jpg);
+background-repeat: no-repeat;
+position: relative;
+background-size: contain; 
+background-size: cover;  
+background-position: center;
+}
+.cake_tiramisu {
+background-image: url(images/tiramisy.jpg);
+background-repeat: no-repeat;
+position: relative;
+background-size: contain; 
+background-size: cover;  
+background-position: center;
+}
+.cake_medovik {
+background-image: url(images/medovic.jpg);
+background-repeat: no-repeat;
+position: relative;
+background-size: contain; 
+background-size: cover;  
+background-position: center;
+text-align: center;
+}
+.cake_beze {
+background-image: url(images/beze.avif);
+background-repeat: no-repeat;
+position: relative;
+background-size: contain; 
+background-size: cover;  
+background-position: center;
+}
+.cake_oksamit {
+background-image: url(images/oksamit.png);
+background-repeat: no-repeat;
+background-size: contain; 
+background-size: cover;  
+background-position: center;
+}
+.cake_lis {
+background-image: url(images/lis.jpg);
+background-repeat: no-repeat;
+background-size: contain; 
+background-size: cover;  
+background-position: center;
+}
+.cake_zacher {
+background-image: url(images/zakher.jpg);
+background-repeat: no-repeat;
+background-size: contain; 
+background-size: cover;  
+background-position: center;
+}
+.cake_kuiv {
+background-image: url(images/kuiv.jpg);
+background-repeat: no-repeat;
+background-size: contain; 
+background-size: cover;  
+background-position: center;
+}
+
+
